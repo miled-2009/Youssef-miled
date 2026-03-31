@@ -1,0 +1,67 @@
+/* Style Professionnel pour Yousef Miled */
+:root {
+    --primary: #2c3e50;    /* Bleu Marine Pro */
+    --accent: #3498db;     /* Bleu Clair */
+    --light: #f4f7f6;      /* Gris très clair pour le fond */
+    --text: #333;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text);
+    background-color: var(--light);
+    margin: 0;
+}
+
+header {
+    background: var(--primary);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 5px solid var(--accent);
+}
+
+header h1 { margin: 0; font-size: 2.5rem; letter-spacing: 1px; }
+
+nav {
+    background: white;
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    color: var(--primary);
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+nav a:hover { color: var(--accent); }
+
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+h2 { color: var(--primary); border-bottom: 2px solid var(--light); padding-bottom: 10px; }
+
+/* Tableau Pro */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+}
+
+th { background: var(--primary);
